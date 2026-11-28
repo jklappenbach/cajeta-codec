@@ -33,7 +33,7 @@ on:
 jobs:
   build:
     name: build + verify (macos-arm64 + macos-x64)
-    runs-on: macos-14   # Apple silicon; ships Xcode + the macOS SDK
+    runs-on: macos-15   # Apple silicon; ships Xcode + the macOS SDK
     steps:
       - name: Checkout cajeta-codec
         uses: actions/checkout@v4
